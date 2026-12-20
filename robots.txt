@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /kayit.html
+Disallow: /odeme-sonuc.html
+
+Sitemap: https://esgakademi.net/sitemap.xml
